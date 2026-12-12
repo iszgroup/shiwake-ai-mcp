@@ -6,13 +6,13 @@
   },
   "metadata": {
     "description": "ISZ Shiwake AI (仕訳AI): Japanese tax & accounting tools",
-    "version": "1.1.8"
+    "version": "1.1.9"
   },
   "plugins": [
     {
       "name": "shiwake-ai",
       "source": "agent-plugin",
-      "description": "ISZ 仕訳AI（Shiwake AI）— 日本の税務・会計 / Japanese tax & accounting. Calculators: year-end adjustment refund, payroll withholding tax, take-home pay and social insurance, furusato nozei limit, depreciation, late-payment tax, consumption tax comparison, account titles with sample journal entries, and qualified invoice registration number checks. Read-only MCP server of ISZ Shiwake AI (ISZ 仕訳AI) for Japanese tax calculations, account title search and invoice number lookup. ISZ Shiwake AI is accounting and tax filing software for Japanese accounting firms, SMBs and sole proprietors."
+      "description": "ISZ 仕訳AI（Shiwake AI）— 日本の税務・会計 / Japanese tax & accounting. Calculators: year-end adjustment refund, payroll withholding tax, take-home pay and social insurance, furusato nozei limit, depreciation, late-payment tax, consumption tax comparison, account titles with sample journal entries, and qualified invoice registration number checks. Read-only MCP server of ISZ Shiwake AI (ISZ 仕訳AI) for Japanese tax calculations, account title search and invoice number lookup. ISZ Shiwake AI is an AI-native accounting and tax filing service in Japan for small and medium-sized businesses and sole proprietors, and for tax accountants and accounting firms."
     }
   ]
 }

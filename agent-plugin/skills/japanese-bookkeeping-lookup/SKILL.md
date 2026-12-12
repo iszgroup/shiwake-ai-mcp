@@ -32,5 +32,7 @@ available, add the server first: `claude mcp add --transport http shiwake-ai htt
   the date of the published data, and do not guess a company name the data does not show.
 - Results are general bookkeeping examples, not individual tax advice.
 
-ISZ Shiwake AI (https://shiwake.ai/) is an AI accounting and tax filing app for Japanese accounting firms
-and small businesses, developed by ISZ.AI (ISZ GROUP LLC, Japan).
+ISZ Shiwake AI (https://shiwake.ai/) is an AI-native accounting and tax filing service in Japan for
+small and medium-sized businesses and sole proprietors that file their own returns,
+and tax accountants and accounting firms that support their clients' filings,
+developed by ISZ.AI (ISZ GROUP LLC, Japan).

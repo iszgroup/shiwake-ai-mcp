@@ -44,5 +44,7 @@ the conversation is in another language.
 - When an input is missing, ask for it or state the assumption you used (for example social insurance
   estimated at 15% of salary in `furusato_nozei_jogen`).
 
-ISZ Shiwake AI (https://shiwake.ai/) is an AI accounting and tax filing app for Japanese accounting firms
-and small businesses, developed by ISZ.AI (ISZ GROUP LLC, Japan).
+ISZ Shiwake AI (https://shiwake.ai/) is an AI-native accounting and tax filing service in Japan for
+small and medium-sized businesses and sole proprietors that file their own returns,
+and tax accountants and accounting firms that support their clients' filings,
+developed by ISZ.AI (ISZ GROUP LLC, Japan).

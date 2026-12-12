@@ -39,10 +39,12 @@ individual tax advice.
 
 ## About
 
-[ISZ Shiwake AI](https://shiwake.ai/) is an AI accounting and tax filing app for Japanese accounting firms
-and small businesses: bookkeeping, financial statements, payroll and tax returns with e-Tax / eLTAX data
+[ISZ Shiwake AI](https://shiwake.ai/) is an AI-native accounting and tax filing service in Japan for
+small and medium-sized businesses and sole proprietors that file their own returns,
+and tax accountants and accounting firms that support their clients' filings:
+bookkeeping, financial statements, payroll and tax returns with e-Tax / eLTAX data
 are free, and only the AI features use AI credits. Developed by [ISZ.AI](https://isz.ai/), the enterprise AI
 brand of [ISZ GROUP LLC](https://iszgroup.com/) (Japan).
 
-[ISZ 仕訳AI](https://shiwake.ai/) は、税理士事務所・中小企業向けの AI 会計・申告ソフトです。
+[ISZ 仕訳AI](https://shiwake.ai/) は、自ら申告する中小企業・個人事業主と、顧問先の申告を支援する税理士・会計事務所向けの AI ネイティブ会計・税務申告サービスです。
 開発：[ISZ.AI](https://isz.ai/)（[ISZ GROUP LLC](https://iszgroup.com/)・日本）
